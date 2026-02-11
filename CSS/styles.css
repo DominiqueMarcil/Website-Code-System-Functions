@@ -1,7 +1,7 @@
  body {
     font-family: Arial, sans-serif, helvitica, sans-serif;
     margin: 20px;
-    background-color: #f7f7f7;
+    /* background-color: #f7f7f7; */
   }
 
   h1 {
@@ -32,7 +32,7 @@
 
   /* Style for each step container */
   .step {
-    background: #fff;
+    background: #f7f7f7;
     padding: 10px;
     border-radius: 8px;
     box-shadow: 0 0 5px rgba(0,0,0,0.1);
